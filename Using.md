@@ -7,7 +7,7 @@ Got `javalib.jar` so that it was stored on the local filesystem: cloned the proj
 ## Imported
 1. Selected &ldquo;File&rdquo; | &ldquo;New&rdquo; | &ldquo;New Module...&rdquo;.
 2. &ldquo;New Module&rdquo;: Selected &ldquo;Import .JAR/.AAR Package&rdquo;.
-3. &ldquo;File name:&rdquo; Browsed to the file you gotten in the previous step.
+3. &ldquo;File name:&rdquo; Browsed to the file gotten in the previous step.
 4. &ldquo;Subproject name:&rdquo; Left `javalib` filled in.
 
 ## Added Dependency
