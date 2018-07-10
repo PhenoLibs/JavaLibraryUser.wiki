@@ -35,7 +35,7 @@ In order for the third (external public storage) instance&rsquo;s `list()` to wo
 ```
 
 ### 3.  `get()`
-In order for `Utils.get()` to work the following element had to be added to the Java Library User app&rsquo;s `app/src/main/AndroidManifest.xml`:
+In order for `Utils.get()` and `Utils.threadedGet()` to work the following element had to be added to the Java Library User app&rsquo;s `app/src/main/AndroidManifest.xml`:
 
 ```xml
 <manifest . . .>
@@ -52,3 +52,4 @@ In order for `Utils.get()` to work the following element had to be added to the 
     </application>
 </manifest>
 ```
+If you want to use one of these methods and your manifest lacks the permission then you should add it.
