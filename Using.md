@@ -14,3 +14,19 @@ Got `javalib.jar` so that it was stored on the local filesystem: cloned the proj
 1. Selected &ldquo;File&rdquo; | &ldquo;Project Structure...&rdquo; | &ldquo;app&rdquo; | &ldquo;Depencencies&rdquo;.
 2. Selected &ldquo;+&rdquo; | &ldquo;3 Module Dependency&rdquo;.
 3. Selected the subproject name designated in step four, above (i.e., &ldquo;:javalib&rdquo;).
+
+## Edited `AndroidManifest.xml`
+Added the following elements to `app/src/main/AndroidManifest.xml`:
+
+```xml
+<manifest . . .>
+    .
+    .
+    .
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET"               />
+    .
+    .
+    .
+</manifest>
+```
