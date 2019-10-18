@@ -9,6 +9,7 @@ Java Library is the Java Library.  It consists of [comma-separated value](https:
 
 ### 2.  Master-Detail Items
 Master-detail items are described by the two interfaces `Item` and `Items`.  They work in conjunction with the [Android Library](https://github.com/PhenoLibs/AndroidLibraryBuilder).
+
 <img src="mstrdtl.png" alt="Master-Detail Interfaces" />
 
 ### 3.  `Dir`
